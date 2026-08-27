@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Villa Pharmacy | Mandeville</title>
+<style>
+  :root{
+    --navy:#0e3b52;
+    --blue:#1c6f9c;
+    --green:#2f8f6f;
+    --paper:#f4f9f8;
+    --ink:#12242b;
+    --line:#d7e6e2;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    line-height:1.5;
+  }
+  .wrap{max-width:1080px; margin:0 auto; padding:0 28px;}
+  header{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:24px 0; border-bottom:1px solid var(--line);
+  }
+  .mark{font-size:21px; font-weight:800; color:var(--navy);}
+  .mark span{color:var(--green);}
+  nav a{color:var(--navy); text-decoration:none; margin-left:26px; font-size:14px; font-weight:600;}
+  .call-btn{
+    background:var(--blue); color:#fff; padding:11px 20px; border-radius:24px;
+    text-decoration:none; font-size:14px; font-weight:700;
+  }
+  .hero{
+    display:grid; grid-template-columns:1.05fr 0.95fr; gap:44px; align-items:center; padding:56px 0 20px;
+  }
+  .eyebrow{
+    display:inline-block; background:#e3f1ee; color:var(--green); padding:6px 14px; border-radius:20px;
+    font-size:12.5px; font-weight:700; margin-bottom:18px;
+  }
+  h1{font-size:44px; font-weight:800; line-height:1.12; color:var(--navy);}
+  h1 .accent{color:var(--blue);}
+  .hero p{margin-top:18px; font-size:16.5px; color:#3d545c; max-width:42ch;}
+  .cta-row{margin-top:26px; display:flex; gap:14px; flex-wrap:wrap;}
+  .primary{
+    background:var(--navy); color:#fff; padding:14px 26px; border-radius:26px;
+    text-decoration:none; font-weight:700; font-size:14.5px;
+  }
+  .secondary{
+    background:#e3f1ee; color:var(--navy); padding:14px 26px; border-radius:26px;
+    text-decoration:none; font-weight:700; font-size:14.5px;
+  }
+  .hero img{
+    width:100%; height:340px; object-fit:cover; border-radius:18px;
+    border:1px solid var(--line);
+  }
+  .rating-strip{
+    display:flex; align-items:center; gap:14px; margin-top:24px;
+    background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 18px; max-width:420px;
+  }
+  .rating-strip .stars{color:#e0a628; font-size:18px; letter-spacing:2px;}
+  .rating-strip .num{font-weight:800; color:var(--navy); font-size:16px;}
+  .rating-strip .sub{font-size:12.5px; color:#5a6f75;}
+  section{padding:56px 0;}
+  .section-head{text-align:center; margin-bottom:40px;}
+  .eyebrow-small{font-size:12px; font-weight:700; color:var(--green); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;}
+  h2{font-size:30px; font-weight:800; color:var(--navy);}
+  .section-head p{color:#5a6f75; margin-top:10px; font-size:15px; max-width:52ch; margin-left:auto; margin-right:auto;}
+  .services{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .service{
+    background:#fff; border:1px solid var(--line); border-radius:16px; padding:26px;
+  }
+  .service .icon{font-size:26px; margin-bottom:12px;}
+  .service h3{font-size:16.5px; font-weight:800; margin-bottom:8px; color:var(--navy);}
+  .service p{font-size:13.5px; color:#4a5f66;}
+  .split{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center;}
+  .split img{width:100%; height:280px; object-fit:cover; border-radius:16px; border:1px solid var(--line);}
+  .split h2{margin-bottom:14px;}
+  .split p{color:#3d545c; font-size:15.5px; margin-bottom:14px;}
+  .reviews-band{
+    background:var(--navy); border-radius:20px; padding:48px 40px; text-align:center; color:#fff;
+  }
+  .reviews-band .big-rating{font-size:52px; font-weight:800; line-height:1;}
+  .reviews-band .stars{color:#e0a628; font-size:24px; letter-spacing:3px; margin:10px 0;}
+  .reviews-band .count{font-size:14.5px; color:#bcd6dc; margin-bottom:22px;}
+  .reviews-band a{
+    display:inline-block; background:#fff; color:var(--navy); padding:12px 24px; border-radius:24px;
+    text-decoration:none; font-weight:700; font-size:14px;
+  }
+  .band{
+    background:var(--green); color:#fff; border-radius:20px; padding:48px 40px; text-align:center;
+  }
+  .band h2{color:#fff;}
+  .band p{color:#dff2ea; max-width:48ch; margin:12px auto 24px; font-size:15px;}
+  footer{padding:44px 0 30px; text-align:center; border-top:1px solid var(--line); margin-top:20px;}
+  .foot-mark{font-weight:800; font-size:16px; color:var(--navy); margin-bottom:8px;}
+  .foot-detail{font-size:13.5px; color:#5a6f75;}
+  @media (max-width:760px){
+    .hero{grid-template-columns:1fr;}
+    h1{font-size:32px;}
+    .services{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    nav{display:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">The Villa <span>Pharmacy</span></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <a class="call-btn" href="tel:8766259395">Call (876) 625-9395</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Mandeville, Jamaica</div>
+      <h1>Tired of waiting on hold for a refill you need <span class="accent">today?</span></h1>
+      <p>Skip the long line and the busy signal. The Villa Pharmacy has been filling Mandeville's prescriptions and answering health questions for years, call ahead and it's ready when you walk in.</p>
+      <div class="cta-row">
+        <a class="primary" href="tel:8766259395">Call to order a refill</a>
+        <a class="secondary" href="#services">See what we handle</a>
+      </div>
+      <div class="rating-strip">
+        <div class="stars">★★★★</div>
+        <div>
+          <div class="num">4.0 out of 5</div>
+          <div class="sub">The Villa Plaza, 320+ Google reviews</div>
+        </div>
+      </div>
+    </div>
+    <img src="https://images.pexels.com/photos/8657366/pexels-photo-8657366.jpeg?auto=compress&cs=tinysrgb&w=900" alt="A pharmacist assisting a customer at the counter">
+  </div>
+
+  <section id="services">
+    <div class="section-head">
+      <div class="eyebrow-small">The Problem We Solve</div>
+      <h2>Out of refills and out of patience?</h2>
+      <p>Between long counter lines and medication that runs out at the worst time, healthcare shouldn't be another errand that eats your day. Here's what we take off your plate.</p>
+    </div>
+    <div class="services">
+      <div class="service">
+        <div class="icon">💊</div>
+        <h3>Prescription fills</h3>
+        <p>Call ahead, skip the wait, most orders ready same day.</p>
+      </div>
+      <div class="service">
+        <div class="icon">🩺</div>
+        <h3>Health screenings</h3>
+        <p>Blood pressure and basic wellness checks, no appointment needed.</p>
+      </div>
+      <div class="service">
+        <div class="icon">🗨️</div>
+        <h3>Pharmacist advice</h3>
+        <p>Questions about a medication or interaction, ask before you leave.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="split">
+      <img src="https://images.pexels.com/photos/5452239/pexels-photo-5452239.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Medication and health products on a shelf">
+      <div>
+        <div class="eyebrow-small">Why Mandeville Trusts Us</div>
+        <h2>Not another faceless drugstore chain.</h2>
+        <p>When you call, you talk to someone who knows Mandeville, not a call center. That's the difference between a pharmacy that fills a slip and one that actually looks out for your household.</p>
+        <a class="secondary" href="tel:8766259395">Call (876) 625-9395</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="section-head">
+      <div class="eyebrow-small">What Neighbors Say</div>
+      <h2>Named directly in real Google reviews of The Villa Plaza</h2>
+      <p>The Villa Plaza carries a 4.0 rating from 320+ Google reviews. The pharmacy gets called out by name again and again.</p>
+    </div>
+    <div class="services">
+      <div class="service">
+        <p style="font-size:15px; color:#12242b; font-style:italic;">"Nice medical plaza, doctors are world class and the pharmacy is fully stocked."</p>
+        <p style="margin-top:14px; font-size:13px; color:#5a6f75;">&mdash; Google review, The Villa Plaza</p>
+      </div>
+      <div class="service">
+        <p style="font-size:15px; color:#12242b; font-style:italic;">"Affordable pharmacy and radiology testing, it's quiet and cool."</p>
+        <p style="margin-top:14px; font-size:13px; color:#5a6f75;">&mdash; Google review, The Villa Plaza</p>
+      </div>
+      <div class="service">
+        <p style="font-size:15px; color:#12242b; font-style:italic;">"Great location for convenient medical and pharmaceutical service."</p>
+        <p style="margin-top:14px; font-size:13px; color:#5a6f75;">&mdash; Google review, The Villa Plaza</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="band">
+      <h2>Need a refill this week?</h2>
+      <p>Call ahead and skip the wait, or walk in during open hours, Mandeville's local pharmacy since day one.</p>
+      <a class="secondary" style="background:#fff;" href="tel:8766259395">Call (876) 625-9395</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-mark">The Villa Pharmacy</div>
+    <div class="foot-detail">Mandeville, Manchester, Jamaica</div>
+    <div class="foot-detail">(876) 625-9395 &nbsp;·&nbsp; villapharmacyrx@gmail.com</div>
+  </footer>
+</div>
+</body>
+</html>
